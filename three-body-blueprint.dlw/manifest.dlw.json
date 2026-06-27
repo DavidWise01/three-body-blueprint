@@ -1,0 +1,11 @@
+{
+  "badge": "DLW-THREE_BODY_BLUEPRINT",
+  "name": "BLUEPRINT · PP",
+  "universe": "PSĒPHOS",
+  "moniker": "⟦BLUEPRINT · PP:three-body-blueprint:4e3750⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "4e3750d7cf934df7aa7ab591e96649741415d4fcd8ed1a25c7128a9cfb44ee1a",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

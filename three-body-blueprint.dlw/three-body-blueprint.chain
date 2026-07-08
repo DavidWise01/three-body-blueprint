@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1050
+slug  : three-body-blueprint
+seal  : 4e3750d7cf934df7aa7ab591e96649741415d4fcd8ed1a25c7128a9cfb44ee1a
+prev  : 1602230f94e508fc258c7b79c9cdbc2e392a374271419f3bc2680b01390f14a9
+link  : 209ffe1ae0e0500609a7f09ad9146a31b13bacb0947b8f46058af5355ce4e986
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
